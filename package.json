@@ -1,0 +1,15 @@
+{
+  "name": "quizz-entre-potes-serveur",
+  "version": "1.0.0",
+  "description": "Serveur du quiz entre potes",
+  "main": "quizz-serveur.js",
+  "scripts": {
+    "start": "node quizz-serveur.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
